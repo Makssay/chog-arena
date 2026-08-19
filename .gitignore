@@ -1,0 +1,28 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+*.log
+
+# Local Codex/Product Design files
+.openai/
+AGENTS.md
+design-qa.md
+design-reference.png
+worker/
+scripts/
+tests/
+
+# Source data that is not required by the website
+tweets.json
+public/data/tweets.json
+
+# Unused local art copies
+public/assets/balance-chog.jpg
+public/assets/eye-chog.jpg
+public/assets/main-chog-2.jpg
+public/assets/winner-chog.jpg
+
+# Use pnpm on Vercel
+package-lock.json
